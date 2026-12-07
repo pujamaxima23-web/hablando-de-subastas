@@ -1,6 +1,6 @@
 # Resumen de edición — "Respeta el proceso"
 
-**Fecha:** 7 dic 2026 · **Formato:** 1080×1920 (9:16), H.264 High, 30 fps, AAC 48 kHz · **Duración:** 55.0 s · **Volumen:** −14 LUFS (estándar de Instagram)
+**Fecha:** 7 dic 2026 · **Formato:** 1080×1920 (9:16), H.264 High, 30 fps, AAC 48 kHz · **Duración:** 51.0 s (versión 2) · **Volumen:** −14 LUFS (estándar de Instagram)
 
 ## Material usado
 - `IMG_0838.MOV` — 4K, 30 fps, 52 s (SDR).
@@ -9,8 +9,9 @@
 - Los originales no se tocaron: se trabajó sobre copias.
 
 ## Voz
-- La voz quedó en **52.6 s**. Solo se quitaron el silencio del inicio, un ruido sin palabras en el segundo 38 y las pausas de más de 0.5 s. No se cambió ninguna palabra.
-- Hay pausas dramáticas un poco más largas (0.65–0.8 s) antes de "En vez de compararte", "Porque lo que hoy nadie ve" y "Así que ya tú sabes".
+- **Versión 2:** se quitó el cierre "Así que ya tú sabes, hablamos ahorita, túmbalo". Ahora termina en "…todo el mundo admire" y la firma. Voz: **48.2 s**.
+- Antes de eso, la voz había quedado en 52.6 s. Solo se quitaron el silencio del inicio, un ruido sin palabras en el segundo 38 y las pausas de más de 0.5 s. No se cambió ninguna palabra.
+- Hay pausas dramáticas un poco más largas (0.65–0.8 s) antes de "En vez de compararte" y "Porque lo que hoy nadie ve".
 - Limpieza: filtro de graves, reducción de ruido suave, EQ (menos "barro" en 220 Hz, más presencia en 3.3 kHz) y compresión moderada (3:1). Tu acento y tu tono quedan igual.
 
 ## Edición de video (16 planos)
@@ -30,8 +31,8 @@
 | 33.6–37.2 | y el tiempo que esa persona invirtió… | **Cámara lenta real** (60 fps al 50 %) |
 | 37.2–40.5 | En vez de compararte… | Brazo extendido pintando |
 | 40.5–43.8 | concéntrate mejor en tu propio proceso | Pintando, plano medio |
-| 43.8–48.5 | Porque lo que hoy nadie ve de ti… | **Cámara lenta** + acercamiento lento |
-| 48.5–55.0 | Así que ya tú sabes… + firma | El carro con el trabajo, acercamiento lento, ritmo más pausado |
+| 43.8–46.0 | Porque lo que hoy nadie ve de ti puede ser | **Cámara lenta** + acercamiento lento |
+| 46.0–51.0 | lo que mañana todo el mundo admire + firma | Preparación → el carro con el trabajo, acercamiento lento, ritmo más pausado |
 
 - Los "detalles" son acercamientos digitales sobre el 4K, de hasta 2×, sin perder nitidez. El material no traía tomas de detalle aparte.
 - **No hay toma del carro terminado** en el material. El cierre usa el carro con el trabajo en proceso.
@@ -41,7 +42,7 @@
 ## Texto en pantalla
 - **Gancho (0–5 s):** "TODOS QUIEREN EL RESULTADO. / POCOS RESPETAN EL PROCESO." en Montserrat Black, con RESULTADO y PROCESO en amarillo #F8D000. Lleva un degradado oscuro suave arriba para que se lea sobre el cielo.
 - **Subtítulos:** Montserrat Bold, blancos, con borde y sombra negra suave. Máximo 2 líneas, un poco debajo del centro (y ≈ 1190 px). En amarillo: RESULTADO(S), PROCESO, SACRIFICIOS, ERRORES, TIEMPO.
-- **Firma:** @nelson23__ en los últimos ~3 s.
+- **Firma:** @nelson23__ en los últimos ~3 s, después de la última frase.
 - **Ortografía:** solo se pusieron acentos ("estás", "tú", "túmbalo") y puntuación. El reconocimiento escuchó "tú **ver** lo bonito": se escribió "tú **ves**".
 
 ## Audio
@@ -56,4 +57,5 @@
 5. Este resumen.
 
 ## Pendientes / notas
-- Dura 55 s, más que los 30–45 s ideales. La voz sola son 52.6 s y no se quitó nada de lo que dices. Para bajar a ~45 s habría que quitar una frase (ver recomendación en el chat).
+- v1 duraba 55 s. En la v2 Nelson escogió la opción 1 y quedó en 51 s.
+- Para bajar a ~45 s se puede quitar "Eso no solamente pasa en los negocios, también pasa en la vida".
