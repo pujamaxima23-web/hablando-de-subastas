@@ -62,6 +62,14 @@
 
   @media (prefers-reduced-motion: reduce){*{transition:none!important}}
 </style>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-61YST4HLGG"></script>
+<script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js',new Date());
+  gtag('config','G-61YST4HLGG');
+</script>
 </head>
 <body>
 
@@ -82,7 +90,7 @@
   </div>
 
   <section>
-    <a class="btn" href="https://app.geest.app/ver2/#/trigger/?pb=eyJJZFRyaWdnZXIiOjI2NzE3fQ==" target="_blank" rel="noopener">Quiero mi cupo</a>
+    <a class="btn" href="https://app.geest.app/ver2/#/trigger/?pb=eyJJZFRyaWdnZXIiOjI2NzE3fQ==" target="_blank" rel="noopener" data-reserva="superior">Quiero mi cupo</a>
   </section>
 
   <section>
@@ -120,11 +128,31 @@
   <section>
     <div class="close">
       <span>¿Te apuntas?</span>
-      <a href="https://app.geest.app/ver2/#/trigger/?pb=eyJJZFRyaWdnZXIiOjI2NzE3fQ==" target="_blank" rel="noopener">Reserva tu cupo aquí</a>
+      <a href="https://app.geest.app/ver2/#/trigger/?pb=eyJJZFRyaWdnZXIiOjI2NzE3fQ==" target="_blank" rel="noopener" data-reserva="inferior">Reserva tu cupo aquí</a>
     </div>
   </section>
 </div>
 
 <footer>Hablando de Subastas 2.0 · NC Auto Import · Santo Domingo, República Dominicana</footer>
+<script>
+(function(){
+  // Guarda el identificador del anuncio con el que llegó el visitante (dura toda la visita).
+  var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','utm_id','ad_id','fbclid','gclid'];
+  var q=new URLSearchParams(location.search), ad={};
+  try{ad=JSON.parse(sessionStorage.getItem('hds_ad')||'{}');}catch(e){}
+  KEYS.forEach(function(k){var v=q.get(k); if(v) ad[k]=v.slice(0,100);});
+  try{sessionStorage.setItem('hds_ad',JSON.stringify(ad));}catch(e){}
+
+  document.querySelectorAll('a[data-reserva]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var p={boton:a.dataset.reserva, texto_boton:a.textContent.trim(), link_url:a.href, transport_type:'beacon'};
+      p.id_anuncio=ad.ad_id||ad.utm_id||ad.utm_content||'';
+      KEYS.forEach(function(k){ if(ad[k]) p[k]=ad[k]; });
+      if(typeof gtag==='function') gtag('event','clic_reserva',p);
+      // No se cancela el clic: el enlace abre Geest en pestaña nueva como siempre.
+    });
+  });
+})();
+</script>
 </body>
 </html>
