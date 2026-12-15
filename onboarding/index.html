@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Completa tu registro de Onboarding · Hablando de Subastas 2.0</title>
+<meta name="description" content="Completa tu registro para el brunch Hablando de Subastas 2.0 del sábado 19 de diciembre.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b1f44">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0b1f44; --navy-2:#132c5c; --yellow:#ffc72c; --white:#fff;
+    --muted:#c9d3e8; --field:rgba(255,255,255,.07); --line:rgba(255,255,255,.18); --error:#ff9b9b;
+    --display:Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;
+    --body:Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{min-height:100vh;background:radial-gradient(120% 60% at 85% 0%,var(--navy-2) 0%,var(--navy) 60%) fixed,var(--navy);color:var(--white);font-family:var(--body);font-size:17px;line-height:1.5;-webkit-text-size-adjust:100%}
+  main{max-width:620px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-left,0px)) 48px}
+  .event{font-family:var(--display);font-weight:800;font-size:.95rem;color:var(--yellow)}
+  h1{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,6.6vw,2.2rem);line-height:1.15;margin:6px 0 10px;text-wrap:balance}
+  .intro{color:var(--muted);margin:0 0 24px}
+  form{display:grid;gap:22px}
+  fieldset{border:0;margin:0;padding:0;min-width:0}
+  .q{display:grid;gap:8px}
+  label.t,legend.t{font-weight:700;font-size:1rem;padding:0;margin-bottom:8px}
+  .n{color:var(--yellow);font-family:var(--display);margin-right:6px}
+  input[type=text],input[type=tel],textarea,select{width:100%;font:inherit;font-size:16px;color:var(--white);background:var(--field);border:1px solid var(--line);border-radius:12px;padding:13px 14px;outline:none}
+  textarea{min-height:92px;resize:vertical}
+  select option{color:#0b1f44}
+  input:focus,textarea:focus,select:focus{border-color:var(--yellow);box-shadow:0 0 0 3px rgba(255,199,44,.25)}
+  ::placeholder{color:rgba(201,211,232,.6)}
+  .hint{font-size:.82rem;color:var(--muted)}
+  .scale{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .opt{position:relative}
+  .opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+  .opt span{display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:12px;background:var(--field);border:1px solid var(--line);font-family:var(--display);font-weight:700;font-size:1.05rem;cursor:pointer;text-align:center;padding:6px}
+  .opt input:checked+span{background:var(--yellow);border-color:var(--yellow);color:var(--navy)}
+  .opt input:focus-visible+span{box-shadow:0 0 0 3px rgba(255,199,44,.45)}
+  .ends{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);margin-top:6px}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .err{color:var(--error);font-size:.85rem;display:none}
+  .q.bad .err{display:block}
+  .q.bad input[type=text],.q.bad input[type=tel],.q.bad textarea,.q.bad .opt span{border-color:var(--error)}
+  button{appearance:none;border:0;border-radius:14px;background:var(--yellow);color:var(--navy);font-family:var(--display);font-weight:800;font-size:1.08rem;min-height:58px;width:100%;cursor:pointer;box-shadow:0 10px 24px rgba(255,199,44,.22)}
+  button[disabled]{opacity:.65;cursor:progress}
+  .status{min-height:1.2em;font-size:.92rem;color:var(--error);text-align:center}
+  .done{display:none;text-align:center;padding:40px 0}
+  .done h2{font-family:var(--display);font-weight:800;font-size:1.7rem;margin:0 0 10px;color:var(--yellow)}
+  .done p{color:var(--muted)}
+  .sent form,.sent .intro,.sent h1,.sent .event{display:none}
+  .sent .done{display:block}
+  .hide{display:none}
+</style>
+<script>
+  window.HDS_PROD=/(^|\.)hablandodesubastas\.com$/.test(location.hostname);
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments);}
+  if(window.HDS_PROD){
+    var s=document.createElement('script');s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id=G-61YST4HLGG';
+    document.head.appendChild(s);
+    gtag('js',new Date());
+    gtag('config','G-61YST4HLGG');
+  }
+</script>
+</head>
+<body>
+<main id="app">
+  <p class="event">Hablando de Subastas 2.0 · Sábado 19 de diciembre, 10:00 a. m.</p>
+  <h1>Completa tu registro de Onboarding</h1>
+  <p class="intro">Son 5 preguntas rápidas. Con tus respuestas preparamos el brunch pensando en ti.</p>
+
+  <form id="f" novalidate>
+    <div class="q" data-q="nombre">
+      <label class="t" for="nombre"><span class="n">1</span>¿Cuál es tu nombre completo?</label>
+      <input type="text" id="nombre" name="nombre" autocomplete="name" maxlength="120" required>
+      <span class="err">Escribe tu nombre completo.</span>
+    </div>
+
+    <div class="q" data-q="whatsapp">
+      <label class="t" for="whatsapp">Tu número de WhatsApp</label>
+      <input type="tel" id="whatsapp" name="whatsapp" autocomplete="tel" inputmode="tel" maxlength="25" placeholder="809 000 0000" required>
+      <span class="hint">El mismo con el que te registraste.</span>
+      <span class="err">Escribe tu número de WhatsApp.</span>
+    </div>
+
+    <div class="q" data-q="tipo_negocio">
+      <label class="t" for="tipo_negocio"><span class="n">2</span>¿Qué tipo de negocio haces actualmente?</label>
+      <input type="text" id="tipo_negocio" name="tipo_negocio" maxlength="500" required>
+      <span class="err">Cuéntanos a qué te dedicas.</span>
+    </div>
+
+    <fieldset class="q" data-q="nivel_subastas">
+      <legend class="t"><span class="n">3</span>¿Qué tanto sabes de subastas y exportaciones?</legend>
+      <div class="scale">
+        <label class="opt"><input type="radio" name="nivel_subastas" value="1" required><span>1</span></label>
+        <label class="opt"><input type="radio" name="nivel_subastas" value="2"><span>2</span></label>
+        <label class="opt"><input type="radio" name="nivel_subastas" value="3"><span>3</span></label>
+        <label class="opt"><input type="radio" name="nivel_subastas" value="4"><span>4</span></label>
+        <label class="opt"><input type="radio" name="nivel_subastas" value="5"><span>5</span></label>
+      </div>
+      <div class="ends"><span>1 = Nada</span><span>5 = Mucho</span></div>
+      <span class="err">Elige un número del 1 al 5.</span>
+    </fieldset>
+
+    <div class="q" data-q="objetivo">
+      <label class="t" for="objetivo"><span class="n">4</span>¿Qué quieres lograr con este curso?</label>
+      <textarea id="objetivo" name="objetivo" maxlength="1000" required></textarea>
+      <span class="err">Cuéntanos qué quieres lograr.</span>
+    </div>
+
+    <fieldset class="q" data-q="asistencia">
+      <legend class="t"><span class="n">5</span>¿Vas solo o acompañado?</legend>
+      <div class="two">
+        <label class="opt"><input type="radio" name="asistencia" value="Solo" required><span>Solo</span></label>
+        <label class="opt"><input type="radio" name="asistencia" value="Acompañado"><span>Acompañado</span></label>
+      </div>
+      <span class="err">Elige una opción.</span>
+    </fieldset>
+
+    <div class="q hide" data-q="acompanantes" id="cuantos">
+      <label class="t" for="acompanantes">¿Cuántas personas te acompañan?</label>
+      <select id="acompanantes" name="acompanantes">
+        <option value="">Elige</option>
+        <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option>
+      </select>
+      <span class="err">Elige cuántas personas.</span>
+    </div>
+
+    <button type="submit" id="enviar">Enviar mi registro</button>
+    <p class="status" id="status" role="alert"></p>
+  </form>
+
+  <div class="done" id="done" aria-live="polite">
+    <h2 id="gracias">¡Listo!</h2>
+    <p>Recibimos tu registro. Nos vemos el sábado 19 de diciembre a las 10:00 a. m.</p>
+  </div>
+</main>
+
+<script>
+(function(){
+  var URL='https://litncdojduwdjusjfckm.supabase.co/rest/v1/hds_onboarding';
+  var KEY='sb_publishable_ARDPz-CX82-tl7R8f7a9ug_Q1AJyw45';
+  var f=document.getElementById('f'), btn=document.getElementById('enviar'), st=document.getElementById('status');
+  var cuantos=document.getElementById('cuantos');
+
+  f.addEventListener('change',function(e){
+    if(e.target.name==='asistencia') cuantos.classList.toggle('hide',e.target.value!=='Acompañado');
+    var q=e.target.closest('.q'); if(q) q.classList.remove('bad');
+  });
+  f.addEventListener('input',function(e){var q=e.target.closest('.q'); if(q) q.classList.remove('bad');});
+
+  function val(n){var el=f.elements[n]; return el? String(el.value||'').trim() : '';}
+
+  f.addEventListener('submit',function(e){
+    e.preventDefault(); st.textContent='';
+    var d={
+      nombre:val('nombre'), whatsapp:val('whatsapp'), tipo_negocio:val('tipo_negocio'),
+      nivel_subastas:parseInt(val('nivel_subastas'),10), objetivo:val('objetivo'),
+      asistencia:val('asistencia'), acompanantes:0
+    };
+    if(d.asistencia==='Acompañado') d.acompanantes=parseInt(val('acompanantes'),10)||0;
+    var bad=[];
+    if(d.nombre.length<3) bad.push('nombre');
+    if(d.whatsapp.replace(/\D/g,'').length<7) bad.push('whatsapp');
+    if(d.tipo_negocio.length<2) bad.push('tipo_negocio');
+    if(!(d.nivel_subastas>=1&&d.nivel_subastas<=5)) bad.push('nivel_subastas');
+    if(d.objetivo.length<2) bad.push('objetivo');
+    if(!d.asistencia) bad.push('asistencia');
+    if(d.asistencia==='Acompañado'&&!d.acompanantes) bad.push('acompanantes');
+    document.querySelectorAll('.q').forEach(function(q){q.classList.toggle('bad',bad.indexOf(q.dataset.q)>-1);});
+    if(bad.length){
+      var first=f.querySelector('.q.bad'); first.scrollIntoView({behavior:'smooth',block:'center'});
+      var inp=first.querySelector('input,textarea,select'); if(inp) inp.focus({preventScroll:true});
+      return;
+    }
+    var o=[]; new URLSearchParams(location.search).forEach(function(v,k){o.push(k+'='+v);});
+    if(o.length) d.origen=o.join('&').slice(0,300);
+
+    btn.disabled=true; btn.textContent='Enviando…';
+    fetch(URL,{method:'POST',headers:{'apikey':KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(d)})
+      .then(function(r){
+        if(!r.ok) throw new Error(r.status);
+        document.getElementById('gracias').textContent='¡Listo, '+d.nombre.split(/\s+/)[0]+'!';
+        document.getElementById('app').classList.add('sent');
+        window.scrollTo(0,0);
+        gtag('event','onboarding_completado',{asistencia:d.asistencia,nivel_subastas:d.nivel_subastas});
+      })
+      .catch(function(){
+        btn.disabled=false; btn.textContent='Enviar mi registro';
+        st.textContent='No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.';
+      });
+  });
+})();
+</script>
+</body>
+</html>
